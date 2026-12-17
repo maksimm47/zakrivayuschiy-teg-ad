@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" fill="none" viewBox="0 0 21 21">
-    <symbol id="save-icon">
+    <symbol id="save-icon" viewBox="0 0 21 21">
         <path fill="currentColor"
             d="M0 0h1.615v1.615H0zM0 1.615h1.615V3.23H0zM0 3.23h1.615v1.615H0zM0 4.846h1.615v1.615H0zM0 6.462h1.615v1.615H0zM0 8.077h1.615v1.615H0zM0 9.692h1.615v1.615H0zM0 11.308h1.615v1.615H0zM0 12.923h1.615v1.615H0zM0 14.538h1.615v1.615H0zM0 16.154h1.615v1.615H0zM0 17.77h1.615v1.615H0zM0 19.385h1.615V21H0zM16.154 0h1.615v1.615h-1.615zM14.538 0h1.615v1.615h-1.615z" />
         <path fill="currentColor"

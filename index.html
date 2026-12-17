@@ -26,7 +26,7 @@
       <h2 class="card-title">Фритрек и нулевой спринт: Подготовка к работе</h2>
       <div class="card__image-container">
         <span class="card__label">&lt;/HTML&gt;</span>
-        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image">
+        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image card-image_type-start">
       </div>
       <div class="card-content">
         <p class="card-content__text">
@@ -56,7 +56,7 @@
       <h2 class="card-title">1 спринт: Я — чистый лист</h2>
       <div class="card__image-container">
         <span class="card__label">&lt;/HTML&gt;</span>
-        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image">
+        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image card-image_type-clean-sheet">
       </div>
       <div class="card-content">
         <p class="card-content__text">
@@ -87,7 +87,7 @@
       <h2 class="card-title">1 спринт: А если не получится?</h2>
       <div class="card__image-container">
         <span class="card__label">&lt;/HTML&gt;</span>
-        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image">
+        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image card-image_type-doubt">
       </div>
       <div class="card-content">
         <p class="card-content__text">
@@ -117,7 +117,7 @@
       <h2 class="card-title">2 спринт: Погоня за идеалом</h2>
       <div class="card__image-container">
         <span class="card__label">&lt;/HTML&gt;</span>
-        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image">
+        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image card-image_type-ideal">
       </div>
       <div class="card-content">
         <p class="card-content__text">
@@ -148,7 +148,7 @@
       <h2 class="card-title">2 спринт: О тех, кто рядом</h2>
       <div class="card__image-container">
         <span class="card__label">&lt;/HTML&gt;</span>
-        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image">
+        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image card-image_type-support">
       </div>
       <div class="card-content">
         <p class="card-content__text">
@@ -180,7 +180,7 @@
       <h2 class="card-title">3 спринт: Обходные стратегии</h2>
       <div class="card__image-container">
         <span class="card__label">&lt;/HTML&gt;</span>
-        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image">
+        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image card-image_type-strategy">
       </div>
       <div class="card-content">
         <p class="card-content__text">
@@ -210,7 +210,7 @@
       <h2 class="card-title">3 спринт: Когда опускаются руки</h2>
       <div class="card__image-container">
         <span class="card__label">Устал</span>
-        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image">
+        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image card-image_type-tired">
       </div>
       <div class="card-content">
         <p class="card-content__text">
@@ -241,7 +241,7 @@
       <h2 class="card-title">«Сейчас я здесь»</h2>
       <div class="card__image-container">
         <span class="card__label">&lt;/HTML&gt;</span>
-        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image">
+        <img src="./images/image.jpg" alt="Пиксель-арт фургон с открытой дверью на ночной улице." class="card-image card-image_type-present">
       </div>
       <div class="card-content">
         <p class="card-content__text">
@@ -269,13 +269,23 @@
       </div>
     </article>
 
-    <button type="button" class="save-button">
+    <button type="button" class="button save-button" onclick="window['modal-id'].showModal()" aria-controls="modal-id">
       <svg class="save-button__icon" width="21" height="21" viewBox="0 0 21 21" aria-hidden="true">
         <use href="./svg/save.svg#save-icon"></use>
       </svg>
       <span class="button__text">Сохранить на память</span>
     </button>
 
+    <dialog class="modal" id="modal-id" aria-labelledby="modal-title">
+        <svg class="save-button__icon modal__icon" width="21" height="21" viewBox="0 0 21 21" aria-hidden="true">
+          <use href="./svg/save.svg#save-icon"></use>
+        </svg>
+        <h3 class="modal__title" id="modal-title">Вставьте
+          дискету, чтобы продолжить</h3>
+      <button type="button" class="button ok-button" onclick="window['modal-id'].close()">
+        <span class="button__text">ОК</span>
+      </button>
+    </dialog>
   </main>
   <script src="./scripts/like.js"></script>
 </body>
