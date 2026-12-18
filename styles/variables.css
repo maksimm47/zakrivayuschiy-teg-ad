@@ -2,6 +2,8 @@
 :root {
   --main-font: "Inter";
   --accent-font: "PressStart2P";
+  --main-color: #fff;
+  --accent-color: #000;
   --main-card-font-weight: 400;
   --card-title-font-weight: 785;
   --body-pattern:
@@ -9,4 +11,6 @@
     repeating-linear-gradient(180deg, #d3d3d3 0 2px, rgb(0 0 0 / 0) 2px 4px),
     linear-gradient(180deg, #e7e7e7 0%, #e7e7e7 0.01%, #1a1a1a 100%);
   --container-width: clamp(375px, 50vw, 700px);
+  --contour-color: var(--accent-color);
+  --animation-fill-color: #ff0000;
 }
