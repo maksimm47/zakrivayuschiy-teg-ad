@@ -83,9 +83,16 @@
   top: 25px;
 }
 
-@supports (mix-blend-mode: hard-light) {
+@supports ((text-stroke: 1px var(--main-color)) or (-webkit-text-stroke: 1px var(--main-color))) {
   .card__label {
     text-shadow: none;
+    text-stroke: 1px var(--main-color);
+    -webkit-text-stroke: 1px var(--main-color);
+  }
+}
+
+@supports (mix-blend-mode: hard-light) {
+  .card__label {
     mix-blend-mode: hard-light;
   }
 }
@@ -140,6 +147,7 @@
 .button__text {
   font-family: var(--accent-font);
   font-size: 14px;
+  line-height: 90%;
   color: var(--main-color);
   position: relative;
   z-index: 1;
@@ -227,11 +235,6 @@
   align-self: center;
   inline-size: 39px;
   block-size: 39px;
-}
-
-.button__text {
-  font-size: 14px;
-  line-height: 90%;
 }
 
 .card__like-button:focus,
